@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Renee's Sanctuary Fund for Humane Care and Charity for Guinea Pigs, a 501(c)(3) sponsored small animal humane-care and education program.">
+<meta property="og:title" content="Renee's Sanctuary Fund">
+<meta property="og:description" content="A 501(c)(3) Sponsored Small Animal Humane-Care &amp; Education Program, launched on Renee's 8th birthday.">
+<meta property="og:image" content="https://arcchatbot.github.io/reneessanctuaryfund/thumb.jpg">
+<meta property="og:url" content="https://arcchatbot.github.io/reneessanctuaryfund/">
+<meta name="twitter:card" content="summary_large_image">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Renee's Sanctuary Fund</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: Renee's birthday party — bunting across the top, pastel balloons around her photo, and each section its own party color (pink, sky, butter, mint) taken from the photo. */
+:root{
+  --bg:#FFF9F3;            /* warm fairy-light white */
+  --surface:#FFFFFF;
+  --ink:#3A2417;           /* Renee's cocoa, for text */
+  --muted:#6E5546;
+  --line:#EBDCCF;
+  --pink:#FFE1EC;  --pink-deep:#D9467F;
+  --sky:#DDF0FC;   --sky-deep:#2C7FB8;
+  --butter:#FFF1BF;--butter-deep:#B07A00;
+  --mint:#DDF3E6;  --mint-deep:#2E8A5F;
+  --lilac:#ECE3FA;
+  --carrot:#E8702A;
+  --teal:#1E7C7A;
+  --on-dark:#FFFFFF;
+  --f-display:"Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
+  --f-body:"Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#1C1724;--surface:#251F2F;--ink:#F6EEE7;--muted:#C9B9AE;--line:#3A3245;
+  --pink:#3A2030;--pink-deep:#FF8DB8;--sky:#1C2D3D;--sky-deep:#7CC4F2;
+  --butter:#3A3118;--butter-deep:#F2C94C;--mint:#1B3328;--mint-deep:#73D3A2;--lilac:#2D2540;
+  --carrot:#FF9A57;--teal:#2A9C99;--on-dark:#FFFFFF;color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1C1724;--surface:#251F2F;--ink:#F6EEE7;--muted:#C9B9AE;--line:#3A3245;
+  --pink:#3A2030;--pink-deep:#FF8DB8;--sky:#1C2D3D;--sky-deep:#7CC4F2;
+  --butter:#3A3118;--butter-deep:#F2C94C;--mint:#1B3328;--mint-deep:#73D3A2;--lilac:#2D2540;
+  --carrot:#FF9A57;--teal:#2A9C99;--on-dark:#FFFFFF;color-scheme:dark}
+
+*{box-sizing:border-box}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.65;overflow-x:hidden}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+h1,h2,h3{font-family:var(--f-display);line-height:1.06;text-wrap:balance;margin:0}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:800;letter-spacing:-.015em}
+h3{font-size:1.2rem;font-weight:700}
+p{margin:0}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.mono{font-family:var(--f-mono);font-size:.92em;letter-spacing:.02em}
+:focus-visible{outline:3px solid var(--carrot);outline-offset:2px;border-radius:6px}
+
+/* bunting */
+.bunting{display:block;width:100%;height:46px}
+.bunting .string{stroke:var(--muted);stroke-width:1.5;fill:none;opacity:.6}
+
+/* opener */
+.hero{position:relative;padding-block:clamp(1.5rem,4vw,3rem) clamp(2.5rem,6vw,4.5rem);background:
+  radial-gradient(circle at 8% 20%, color-mix(in srgb,var(--pink) 90%,transparent) 0 120px, transparent 121px),
+  radial-gradient(circle at 92% 75%, color-mix(in srgb,var(--sky) 90%,transparent) 0 150px, transparent 151px),
+  radial-gradient(circle at 55% 105%, color-mix(in srgb,var(--butter) 90%,transparent) 0 110px, transparent 111px)}
+.hero-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+@media (max-width:820px){.hero-grid{grid-template-columns:1fr}}
+.hero-grid > *{min-width:0}
+.hero-wide{max-width:1240px}
+.hero h1{font-size:clamp(2.6rem,6vw,4.8rem)}
+.announce{display:inline-flex;gap:.55rem;align-items:center;background:var(--pink-deep);color:var(--on-dark);border-radius:999px;padding:.4rem .95rem;font-weight:700;font-size:.86rem;letter-spacing:.02em}
+.announce .dot{width:8px;height:8px;border-radius:50%;background:var(--butter);animation:twinkle 2.4s ease-in-out infinite}
+@keyframes twinkle{50%{opacity:.35}}
+.hero h1{font-size:clamp(2.7rem,7.2vw,5.4rem);font-weight:800;letter-spacing:-.03em;margin-top:1.1rem}
+.hero h1 small{display:block;font-size:.36em;font-weight:600;letter-spacing:0;color:var(--muted);margin-bottom:.35rem}
+.hero h1 .c1{color:var(--pink-deep)} .hero h1 .c2{color:var(--sky-deep)} .hero h1 .c3{color:var(--mint-deep)}
+.tagline{margin-top:.9rem;display:inline-block;font-family:var(--f-display);font-weight:700;font-size:clamp(1rem,1.6vw,1.15rem);line-height:1.35;color:var(--teal);background:var(--surface);border:2px solid color-mix(in srgb,var(--teal) 35%,transparent);border-radius:14px;padding:.45rem .85rem;max-width:100%}
+.hero h1 .descriptor{display:block;margin-top:.5rem;font-size:.34em;font-weight:700;letter-spacing:.01em;color:var(--ink)}
+.lede{font-size:clamp(1.1rem,1.7vw,1.3rem);color:var(--muted);max-width:46ch;margin-top:1.3rem}
+.lights{display:flex;gap:.9rem;margin-top:1.6rem}
+.lights span{width:10px;height:10px;border-radius:50%;background:var(--butter-deep);box-shadow:0 0 10px 3px color-mix(in srgb,var(--butter-deep) 50%,transparent);animation:twinkle 2.8s ease-in-out infinite}
+.lights span:nth-child(2n){animation-delay:.7s;background:var(--pink-deep);box-shadow:0 0 10px 3px color-mix(in srgb,var(--pink-deep) 45%,transparent)}
+.lights span:nth-child(3n){animation-delay:1.4s;background:var(--sky-deep);box-shadow:0 0 10px 3px color-mix(in srgb,var(--sky-deep) 45%,transparent)}
+
+.photo-wrap{position:relative;padding:1.5rem 1rem}
+.photo-card{position:relative;z-index:1;margin:0;background:var(--surface);border-radius:28px;padding:.75rem;transform:rotate(1.4deg);box-shadow:0 22px 44px -26px color-mix(in srgb,var(--pink-deep) 60%,transparent)}
+.photo-card img{display:block;width:100%;max-width:100%;height:auto;border-radius:20px}
+.balloon{position:absolute;z-index:2;width:62px;height:74px;border-radius:50% 50% 48% 48%;animation:bob 5s ease-in-out infinite}
+.balloon::after{content:"";position:absolute;left:50%;top:100%;width:1.5px;height:46px;background:var(--muted);opacity:.5}
+.balloon::before{content:"";position:absolute;left:28%;top:18%;width:22%;height:22%;border-radius:50%;background:rgba(255,255,255,.55)}
+.b1{background:#F6A6C6;left:-6px;top:-4px}
+.b2{background:#9FD3F5;right:-4px;top:10px;width:54px;height:64px;animation-delay:1.2s}
+.b3{background:#FFE07A;right:18px;bottom:-14px;width:48px;height:58px;animation-delay:2.1s}
+.b4{background:#CDB8F2;left:22px;bottom:-22px;width:44px;height:52px;animation-delay:.6s}
+@keyframes bob{50%{transform:translateY(-8px) rotate(3deg)}}
+button.balloon{border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button.balloon:hover{filter:brightness(1.05) saturate(1.1)}
+button.balloon:focus-visible{outline:3px solid var(--carrot);outline-offset:4px}
+.balloon.popped{animation:pop .22s ease-out forwards;pointer-events:none}
+.balloon.popped::after{opacity:0}
+.balloon.gone{visibility:hidden}
+.balloon.back{animation:inflate .6s cubic-bezier(.3,1.6,.5,1) both, bob 5s ease-in-out .6s infinite}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1.6);opacity:0}}
+@keyframes inflate{from{transform:scale(.1) translateY(30px);opacity:0}to{transform:scale(1);opacity:1}}
+.confetti{position:absolute;z-index:3;width:8px;height:12px;border-radius:2px;pointer-events:none;animation:burst .8s ease-out forwards}
+@keyframes burst{to{transform:translate(var(--dx),var(--dy)) rotate(var(--rot));opacity:0}}
+.pop-word{position:absolute;z-index:3;font-family:var(--f-display);font-weight:800;font-size:1.3rem;color:var(--pink-deep);pointer-events:none;animation:popword .7s ease-out forwards;transform:translate(-50%,-50%)}
+@keyframes popword{0%{opacity:0;transform:translate(-50%,-50%) scale(.6)}25%{opacity:1;transform:translate(-50%,-80%) scale(1.15)}100%{opacity:0;transform:translate(-50%,-140%) scale(1)}}
+.pop-hint{position:absolute;left:0;right:0;bottom:-1.6rem;text-align:center;font-size:.82rem;color:var(--muted);margin:0}
+@media (prefers-reduced-motion: reduce){.balloon.popped{opacity:0}.confetti,.pop-word{display:none}}
+
+/* chapters */
+section.ch{position:relative;padding-block:0 clamp(3rem,6vw,5rem)}
+section.ch > .wrap{padding-top:clamp(1.5rem,4vw,2.5rem)}
+.ch-pink{background:
+  radial-gradient(circle at 96% 18%, color-mix(in srgb,var(--pink) 95%,transparent) 0 170px, transparent 171px),
+  radial-gradient(circle at 2% 88%, color-mix(in srgb,var(--lilac) 95%,transparent) 0 120px, transparent 121px), var(--bg)}
+.ch-butter{background:
+  radial-gradient(circle at 4% 20%, color-mix(in srgb,var(--butter) 95%,transparent) 0 150px, transparent 151px),
+  radial-gradient(circle at 94% 85%, color-mix(in srgb,var(--pink) 95%,transparent) 0 130px, transparent 131px), var(--bg)}
+.ch-sky{background:
+  radial-gradient(circle at 92% 22%, color-mix(in srgb,var(--sky) 95%,transparent) 0 160px, transparent 161px),
+  radial-gradient(circle at 8% 92%, color-mix(in srgb,var(--mint) 95%,transparent) 0 110px, transparent 111px), var(--bg)}
+.ch-mint{background:
+  radial-gradient(circle at 6% 30%, color-mix(in srgb,var(--mint) 95%,transparent) 0 140px, transparent 141px),
+  radial-gradient(circle at 90% 80%, color-mix(in srgb,var(--butter) 95%,transparent) 0 120px, transparent 121px), var(--bg)}
+.bunting.mini{height:30px;opacity:.95}
+.purpose > div,.letter,.coming,.idcard{box-shadow:0 16px 36px -24px color-mix(in srgb,var(--pink-deep) 55%,transparent)}
+.purpose > div,.letter,.coming{border:1px solid var(--line)}
+.lights.center{justify-content:center;margin-top:0;margin-bottom:1.6rem}
+.ch-pink .eyebrow{color:var(--pink-deep)} .ch-sky .eyebrow{color:var(--sky-deep)} .ch-butter .eyebrow{color:var(--butter-deep)} .ch-mint .eyebrow{color:var(--mint-deep)}
+.ch-head{display:grid;gap:.7rem;max-width:60ch;margin-bottom:2rem}
+.ch-head p{color:var(--ink);font-size:1.05rem}
+
+.purpose{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+@media (max-width:820px){.purpose{grid-template-columns:1fr}}
+.purpose > div{display:grid;gap:.5rem;align-content:start;background:var(--surface);border-radius:20px;padding:1.3rem;border-top:6px solid var(--pink-deep)}
+.purpose > div:nth-child(2){border-top-color:var(--teal)}
+.purpose > div:nth-child(3){border-top-color:var(--carrot)}
+.purpose p{color:var(--muted);font-size:.98rem}
+.tracks{margin-top:1.2rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media (max-width:760px){.tracks{grid-template-columns:1fr}}
+.track{border-radius:20px;padding:1.4rem;display:grid;gap:.6rem;align-content:start;color:var(--on-dark)}
+.track.t1{background:var(--pink-deep)} .track.t2{background:var(--sky-deep)}
+.track .num{font-family:var(--f-mono);font-size:.8rem;background:rgba(255,255,255,.22);padding:.2rem .55rem;border-radius:6px;justify-self:start}
+.track p{opacity:.95;font-size:.96rem}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .track{color:#1C1724}:root:not([data-theme="light"]) .track .num{background:rgba(0,0,0,.14)}}
+:root[data-theme="dark"] .track{color:#1C1724}
+:root[data-theme="dark"] .track .num{background:rgba(0,0,0,.14)}
+.not{margin-top:1.6rem;font-size:.95rem;color:var(--ink);max-width:70ch}
+
+.letter{display:grid;gap:1.1rem;max-width:62ch;font-size:1.08rem;background:var(--surface);border-radius:26px;padding:clamp(1.4rem,4vw,2.6rem);position:relative}
+.letter .open{font-family:var(--f-display);font-size:clamp(1.4rem,2.4vw,1.8rem);font-weight:700;line-height:1.25;color:var(--pink-deep)}
+.letter .sig{font-family:var(--f-display);font-size:1.4rem;font-weight:700;color:var(--carrot)}
+.thanks{display:grid;gap:.8rem;padding-top:.4rem}
+.family{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem}
+@media (max-width:560px){.family{grid-template-columns:1fr}}
+.family li{display:grid;gap:.1rem;border-radius:16px;padding:.8rem 1rem;min-width:0}
+.family li span{font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.family li b{font-family:var(--f-display);font-size:1.12rem;line-height:1.2}
+.family .f1{background:var(--pink)} .family .f1 span{color:var(--pink-deep)}
+.family .f2{background:var(--sky)} .family .f2 span{color:var(--sky-deep)}
+.family .f3{background:var(--mint)} .family .f3 span{color:var(--mint-deep)}
+.carrot8{position:absolute;right:clamp(1rem,3vw,2rem);top:clamp(1rem,3vw,2rem);font-family:var(--f-display);font-weight:800;font-size:clamp(3rem,7vw,4.5rem);line-height:1;color:var(--carrot);opacity:.9}
+
+.org{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:start}
+@media (max-width:820px){.org{grid-template-columns:1fr}}
+.org > *{min-width:0}
+.org .prose{display:grid;gap:1rem;max-width:60ch}
+.idcard{background:var(--teal);color:var(--on-dark);border-radius:22px;padding:1.5rem;display:grid;gap:.9rem}
+.idcard dl{margin:0;display:grid;gap:.75rem}
+.idcard dt{font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;opacity:.8}
+.idcard dd{margin:0;font-weight:600}
+.idcard .mono{font-size:1.15rem}
+
+.coming{display:grid;gap:.6rem;background:var(--surface);border-radius:24px;padding:clamp(1.4rem,3vw,2.2rem);border:3px dashed var(--mint-deep)}
+.coming h2{font-size:clamp(1.6rem,3vw,2.2rem);color:var(--mint-deep)}
+
+footer{padding-block:2rem 2.5rem;font-size:.9rem;color:var(--muted)}
+
+/* photo-first opener */
+.hero-stack{display:grid;gap:clamp(2rem,4vw,3rem);justify-items:center;text-align:center;max-width:1180px}
+.hero-stack .photo-wrap{width:100%;max-width:1000px;padding:1.5rem clamp(.5rem,3vw,2.5rem) 2.2rem}
+.hero-stack .photo-card{transform:rotate(-.6deg);padding:clamp(.5rem,1.2vw,1rem);border-radius:32px}
+.hero-stack .photo-card img{border-radius:24px}
+.hero-stack .balloon{width:clamp(56px,8vw,96px);height:clamp(66px,9.5vw,114px)}
+.hero-stack .b1{left:0;top:0}.hero-stack .b2{right:0;top:2rem}
+.hero-stack .b3{right:2rem;bottom:0}.hero-stack .b4{left:2.5rem;bottom:-.5rem}
+.hero-stack .balloon::after{height:clamp(40px,6vw,70px)}
+.hero-stack .pop-hint{bottom:-.2rem}
+.hero-text{display:grid;justify-items:center;max-width:820px}
+.hero-text .lede{margin-inline:auto}
+.hero-text .lights{justify-content:center}
+</style>
+</head>
+<body>
+
+<svg class="bunting" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true">
+  <defs>
+    <pattern id="flags" width="240" height="46" patternUnits="userSpaceOnUse">
+      <path d="M0 4 L20 40 L40 6Z" fill="#F6A6C6"/>
+      <path d="M40 6 L60 42 L80 8Z" fill="#7FD0C8"/>
+      <path d="M80 8 L100 42 L120 8Z" fill="#FFD27A"/>
+      <path d="M120 8 L140 42 L160 6Z" fill="#9FD3F5"/>
+      <path d="M160 6 L180 40 L200 4Z" fill="#F7A27A"/>
+      <path d="M200 4 L220 38 L240 4Z" fill="#CDB8F2"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="46" fill="url(#flags)"/>
+  <path class="string" d="M0 4 Q600 12 1200 4"/>
+</svg>
+
+<header class="hero">
+  <div class="wrap hero-stack">
+    <div class="photo-wrap">
+      <button type="button" class="balloon b1" data-color="#F6A6C6" aria-label="Pop the pink balloon"></button>
+      <button type="button" class="balloon b2" data-color="#9FD3F5" aria-label="Pop the blue balloon"></button>
+      <figure class="photo-card">
+        <img src="renee.jpg" width="960" height="702" alt="Renee, a short-haired brown and tan guinea pig, wrapped in a pink fleece blanket inside a cardboard house with a “Happy 8th Birthday, Renee!” sign, balloons, bunting, and a bowl of hay with a carrot-shaped number 8">
+      </figure>
+      <button type="button" class="balloon b3" data-color="#FFE07A" aria-label="Pop the yellow balloon"></button>
+      <button type="button" class="balloon b4" data-color="#CDB8F2" aria-label="Pop the purple balloon"></button>
+      <p class="pop-hint">Tap a balloon to pop it</p>
+    </div>
+    <div class="hero-text">
+      <span class="announce"><span class="dot" aria-hidden="true"></span>Announcing · December 8, 2026</span>
+      <h1><small>Introducing</small><span class="c1">Renee's</span> <span class="c2">Sanctuary</span> <span class="c3">Fund</span><span class="descriptor">for Humane Care and Charity for Guinea Pigs</span></h1>
+      <p class="tagline">A 501(c)(3) Sponsored Small Animal Humane-Care &amp; Education Program</p>
+      <p class="lede">Launched on Renee's 8th birthday, for guinea pigs and the people who care for them.</p>
+      <div class="lights" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</header>
+
+<section class="ch ch-butter" id="story">
+  <svg class="bunting mini" viewBox="0 0 1200 30" preserveAspectRatio="none" aria-hidden="true"><rect width="1200" height="30" fill="url(#flags)"/></svg>
+  <div class="wrap">
+    <div class="letter">
+      <span class="carrot8" aria-hidden="true">8</span>
+      <span class="eyebrow" style="color:var(--butter-deep)">Happy birthday, Renee</span>
+      <h2>Renee's Story: From a State Fair Scare, to a Forever Home, to a Humane-Care Guinea Pig Fund</h2>
+      <p class="open">In 2018, I went to a local state fair in Richmond, where I saw livestock and small animals, including guinea pigs for the first time.</p>
+      <p>To my dismay, the guinea pigs on display were in poor health and kept in unsanitary enclosures, which made me empathize with them. Afterward, I asked my mom if we could adopt a guinea pig and give it a proper home, so we made plans to adopt one from PetSmart.</p>
+      <p>That summer, my mother took me to PetSmart to look for a guinea pig. None were on display, but in a quarantine area in the back of the store, I found a 6-month-old short-haired brown and tan guinea pig. That was Renee. We brought her home that same day to a new, loving and long life. Six months later, on December 8, 2018, we began celebrating that day as her birthday.</p>
+      <p>At the time, I had no idea she would still be by my side eight years later, or that she would lead me to a mission of humane living for small species.</p>
+      <p>To celebrate her healthy life, I have founded Renee's Sanctuary Fund, a 501(c)(3) sponsored small animal humane-care and charity program for guinea pigs, in collaboration with Siblings United Visitations. I want more guinea pigs to get the space, food, companionship and medical care Renee has had funded for her, and the love and adoration she's brought since joining our family.</p>
+      <div class="thanks">
+        <p>Thank you to my mother and my siblings who continue to take care of her along the way!</p>
+        <ul class="family">
+          <li class="f1"><span>Mother</span><b>Jakeisha Pollard</b></li>
+          <li class="f2"><span>Sister</span><b>Najai Pollard</b></li>
+          <li class="f3"><span>Brother</span><b>Nathaniel Pollard Jr.</b></li>
+        </ul>
+      </div>
+      <p class="sig">Love, Nic</p>
+    </div>
+  </div>
+</section>
+
+<section class="ch ch-pink" id="purpose">
+  <svg class="bunting mini" viewBox="0 0 1200 30" preserveAspectRatio="none" aria-hidden="true"><rect width="1200" height="30" fill="url(#flags)"/></svg>
+  <div class="wrap">
+    <div class="ch-head">
+      <span class="eyebrow">What the fund is for</span>
+      <h2>Humane living for small species</h2>
+      <p>Guinea pigs are too often treated as disposable event props or kept in cramped setups without enough space, proper food, or a vet who treats exotic animals. Renee's Sanctuary Fund pays for the care they need and teaches the standards they deserve.</p>
+    </div>
+    <div class="purpose">
+      <div><h3>Fund real care</h3><p>Exotic veterinary care, roomier habitats such as C&amp;C enclosures and washable fleece, and bulk timothy hay and nutrition.</p></div>
+      <div><h3>Teach the standards</h3><p>Every applicant reviews and commits to five care standards: no prop or breeding use, spacious indoor housing, unlimited hay with daily vitamin C, companionship, and exotic vet access.</p></div>
+      <div><h3>Celebrate new homes</h3><p>Verified “New Homes” success stories that show what good care looks like.</p></div>
+    </div>
+    <div class="tracks">
+      <article class="track t1"><span class="num">TRACK 1</span><h3>Sanctuary Grants</h3><p>For verified partner sanctuaries supporting rescued or adopted guinea pigs: vet care, habitat expansions and bulk food.</p></article>
+      <article class="track t2"><span class="num">TRACK 2</span><h3>Community-Based Grants</h3><p>Micro-grants for home caretakers, scholarships for college students who care for guinea pigs, local community initiatives, and “New Homes” spotlights.</p></article>
+    </div>
+    <p class="not"><b>How it works:</b> the fund makes grants and provides education. It does not house, transport or directly care for animals. Grants are awarded using written criteria and paid against documentation such as vet invoices and receipts.</p>
+  </div>
+</section>
+
+<section class="ch ch-sky" id="organization">
+  <svg class="bunting mini" viewBox="0 0 1200 30" preserveAspectRatio="none" aria-hidden="true"><rect width="1200" height="30" fill="url(#flags)"/></svg>
+  <div class="wrap org">
+    <div class="prose">
+      <span class="eyebrow">Who runs it</span>
+      <h2>An official charity program</h2>
+      <p>The fund operates under the fiscal sponsorship of the organization listed here. <b>Nicolas Pollard</b> serves as the fund's Program Manager, overseeing its care education and both grant tracks.</p>
+      <p><b>The fund is not accepting donations at this time.</b> This page is an announcement only.</p>
+    </div>
+    <aside class="idcard" aria-label="Organization details">
+      <dl>
+        <div><dt>Operated by</dt><dd>Siblings United Visitations Inc.</dd></div>
+        <div><dt>Status</dt><dd>501(c)(3) public charity</dd></div>
+        <div><dt>EIN</dt><dd class="mono">33-2000493</dd></div>
+        <div><dt>Based in</dt><dd>Las Vegas, Nevada</dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<section class="ch ch-mint" id="next">
+  <svg class="bunting mini" viewBox="0 0 1200 30" preserveAspectRatio="none" aria-hidden="true"><rect width="1200" height="30" fill="url(#flags)"/></svg>
+  <div class="wrap">
+    <div class="coming">
+      <span class="eyebrow">What's next</span>
+      <h2>Grant intake begins in 2027</h2>
+      <p>Sanctuaries, home caretakers, college students and community groups will be able to apply then.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Renee's Sanctuary Fund</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const wrap = document.querySelector(".photo-wrap");
+  if (!wrap) return;
+  const COLORS = ["#F6A6C6","#9FD3F5","#FFE07A","#CDB8F2","#7FD0C8","#F7A27A"];
+  let ctx = null;
+  function popSound(){
+    try{
+      ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
+      const len = Math.floor(ctx.sampleRate * 0.09);
+      const buf = ctx.createBuffer(1, len, ctx.sampleRate);
+      const d = buf.getChannelData(0);
+      for (let i = 0; i < len; i++) d[i] = (Math.random()*2-1) * Math.pow(1 - i/len, 3);
+      const src = ctx.createBufferSource(); src.buffer = buf;
+      const f = ctx.createBiquadFilter(); f.type = "bandpass"; f.frequency.value = 1400; f.Q.value = .8;
+      const g = ctx.createGain(); g.gain.value = .55;
+      src.connect(f); f.connect(g); g.connect(ctx.destination); src.start();
+    }catch(_){}
+  }
+  function burst(b){
+    const wr = wrap.getBoundingClientRect(), br = b.getBoundingClientRect();
+    const cx = br.left - wr.left + br.width/2, cy = br.top - wr.top + br.height/2;
+    const word = document.createElement("span");
+    word.className = "pop-word"; word.textContent = "Pop!";
+    word.style.left = cx + "px"; word.style.top = cy + "px";
+    wrap.append(word); setTimeout(() => word.remove(), 800);
+    for (let i = 0; i < 16; i++){
+      const c = document.createElement("span");
+      c.className = "confetti";
+      const ang = Math.random() * Math.PI * 2, dist = 40 + Math.random() * 60;
+      c.style.left = cx + "px"; c.style.top = cy + "px";
+      c.style.background = i % 3 === 0 ? b.dataset.color : COLORS[i % COLORS.length];
+      c.style.setProperty("--dx", Math.cos(ang) * dist + "px");
+      c.style.setProperty("--dy", Math.sin(ang) * dist + 20 + "px");
+      c.style.setProperty("--rot", (Math.random() * 540 - 270) + "deg");
+      wrap.append(c); setTimeout(() => c.remove(), 900);
+    }
+  }
+  wrap.querySelectorAll("button.balloon").forEach(b => {
+    b.addEventListener("click", () => {
+      if (b.classList.contains("popped")) return;
+      popSound(); burst(b);
+      b.classList.remove("back"); b.classList.add("popped");
+      setTimeout(() => { b.classList.add("gone"); }, 230);
+      setTimeout(() => {
+        b.classList.remove("popped","gone");
+        void b.offsetWidth;
+        b.classList.add("back");
+      }, 3500);
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
